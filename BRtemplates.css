@@ -1,0 +1,368 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    font-family: sans-serif;
+}
+
+nav {
+    background-color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    z-index: 2;
+
+}
+
+.logo {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 16px 24px
+}
+
+.logo:hover {
+    background-color: lightgray;
+    color: black;
+
+}
+
+.logo-span {
+    font-weight: 200;
+    letter-spacing: 4px;
+    padding-left: 5px;
+}
+
+ul {
+    display: flex;
+}
+
+li a {
+    color: black;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 16px 24px;
+    letter-spacing: 2px;
+}
+
+li a:hover {
+    background-color: lightgray;
+    color: black;
+}
+.imgbox{
+    position: relative;
+    
+}
+.center{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.imgbox span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.the-Br{
+    color: white;
+    background-color: rgb(55, 50, 50);
+    font-size: 2rem;
+    font-weight: bold;
+    padding:10px 15px;
+    letter-spacing: 2px;
+    z-index: 0;
+}
+.arch{
+    color: white;
+    font-size: 2rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: 4px;
+}
+.container {
+    position: relative;
+
+
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.img-4 {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.inline-flex {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.hero-text-b {
+    padding: 10px 16px;
+    background-color: black;
+    color: white;
+    font-size: 40px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.hero-text-s {
+    color: white;
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: 6px;
+}
+
+.container-1 {
+    height: auto;
+    width: 100%;
+    border-top: 1px solid lightgray;
+
+}
+
+/* projects */
+.main-section{
+    height: 45px;
+    margin: 55px 30px;
+    justify-content: space-between;
+}
+.projects{
+    font-size: 23.5px;
+    margin-bottom: 60px;
+    font-weight: 100;
+    padding-top: 20px;
+}
+.card-flex{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+}
+.card-holder {
+    padding: 30px;
+    padding-top: 40px;
+}
+
+.text-header {
+    padding: 0px 30px 0px 30px;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.text-header h4 {
+    font-size: 25px;
+    font-weight: 200;
+    padding: 20px 0px 20px 0px;
+    margin-top: 30px;
+}
+
+.img-body {
+    height: auto;
+    width: 100%;
+}
+
+.img-card {
+    position: relative;
+    flex: 1 1 calc(25%-20px);
+}
+
+.img-card div {
+    position: absolute;
+    top: 0px;
+    background-color: black;
+    color: white;
+    padding: 10px 18px;
+}
+
+.body-text {
+    letter-spacing: normal;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* ABOUT */
+.about{
+    padding: 0px 30px 0px 30px;
+}
+.about h3{
+    font-size: 25px;
+    text-transform: capitalize;
+    padding: 15px 0px 15px 0px;
+    font-weight: 200;
+}
+.lorem{
+    padding: 15px 0px 15px 0px;
+    font-size: 16px;
+}
+.about-flex{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+}
+
+.about-container{
+    width: 100%;
+}
+.about-container h6{
+    font-size: 15px;
+    font-weight: 100;
+    opacity: 0.6;
+}
+
+.about-img{
+    height: auto;
+    width: 100%;
+    margin-top: 30px;
+    display: block;
+}
+
+.btn-1{
+    padding: 10px 24px;
+    text-align: center;
+    font-size: 16px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-1:hover{
+    background-color: grey;
+    color: black;
+}
+.about-card{
+    border-top: 1px solid lightgrey;
+}
+
+.about-main{
+    padding: 0px 30px 0px 30px;
+}
+
+.about-main h4{
+    padding: 15px 0px 15px 0px;
+    font-size: 25px;
+    font-weight: 200;
+}
+
+.about-card p{
+    padding: 15px 0px 15px 0px;
+    font-size: 16px;
+}
+
+.label-card {
+    padding: 30px;
+}
+
+.label-card h4 {
+    font-size: 25px;
+    font-weight: 200;
+    padding: 20px 0px 20px 0px;
+}
+
+.input-card {
+    border-top: 1px solid lightgray;
+}
+
+.input-card p {
+    font-size: 16px;
+    font-weight: 100;
+    padding: 10px 0px 10px 0px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.btn {
+    background-color: black;
+    color: white;
+    padding: 12px 24px;
+    margin-top: 20px;
+    cursor: pointer;
+    border: none;
+    font-size: 18px ;
+}
+
+.btn:hover {
+    background-color: lightgrey;
+    color: black;
+}
+
+.img-section {
+    padding: 0px 30px 0px 30px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+
+}
+
+.img-section img {
+    width: 100%;
+    height: auto;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+}
+
+footer p {
+    font-size: 16px;
+}
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+@media (max-width: 600px){
+    nav{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    ui{
+        flex-direction: column;
+        width: 100%;
+    }
+    li{
+        display: block;
+        width: 100%;
+        padding: 10px;
+    }
+}
+@media (max-width: 600px){
+    .hero-text-b,
+    .hero-text-s{
+        font-size: 20px;
+    }
+    .card-flex{
+        grid-template-columns: 1fr;
+    }
+    .about-flex{
+        grid-template-columns: 1fr;
+    }
+}
